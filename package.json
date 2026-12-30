@@ -1,0 +1,23 @@
+{
+  "name": "@YOUR-NPM-USERNAME/quick-json-formatter",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON formatter, validator, minifier, and deterministic key-sorter for CLI, CI, and browser.",
+  "bin": {
+    "qjson": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": ["json", "formatter", "validator", "cli", "sort-keys", "zero-dependency"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/quick-json-formatter.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
