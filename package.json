@@ -1,5 +1,5 @@
 {
-  "name": "@YOUR-NPM-USERNAME/quick-json-formatter",
+  "name": "@nirajkg09/quick-json-formatter",
   "version": "1.0.0",
   "description": "Zero-dependency JSON formatter, validator, minifier, and deterministic key-sorter for CLI, CI, and browser.",
   "bin": {
@@ -15,7 +15,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-USERNAME/quick-json-formatter.git"
+    "url": "git+https://github.com/nirajkg09/quick-json-formatter.git"
   },
   "engines": {
     "node": ">=18"
